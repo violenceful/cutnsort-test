@@ -1,0 +1,42 @@
+{
+  "unchanged": [
+    "ads.js",
+    "adventureui.js",
+    "analytics.js",
+    "collections.js",
+    "core.js",
+    "dom.js",
+    "editor.js",
+    "factory.js",
+    "generator.js",
+    "geometry.js",
+    "input.js",
+    "levels.js",
+    "localization.js",
+    "main.js",
+    "materials.js",
+    "mechanics.js",
+    "modes.js",
+    "palette.js",
+    "random.js",
+    "revolution.js",
+    "runtime.js",
+    "samples.js",
+    "solver.js",
+    "storage.js",
+    "ui.js",
+    "worldgen.js",
+    "worlds.js"
+  ],
+  "changed": [
+    "audio.js",
+    "economy.js",
+    "effects.js",
+    "identity.js",
+    "render.js",
+    "session.js",
+    "software3d.js",
+    "visualphysics.js",
+    "webgl.js"
+  ]
+}

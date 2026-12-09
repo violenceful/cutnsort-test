@@ -1,0 +1,19 @@
+# V7.8 — Monetization foundation / integration contract
+
+This version intentionally contains no live advertising or billing SDK, accounts, credentials, price promises, network requests or real charges. Web HTML retains the clearly labeled demo ads for offline testing. Native mode never substitutes demo rewards for unavailable ads. Remove Ads is a planned non-consumable product, not a subscription, and disables only automatic interstitials. Its actual SKU and price must be configured by the owner after eligibility verification. No consumable real-money packs are enabled.
+
+## Adapter
+Implement `native/monetization.mjs::makeNativeMonetization()` to return a provider object (currently null). `native/entry.mjs` exposes it through `CSNative.monetization` before importing the game. The interface:
+
+- `showAd({kind,placement,requestId})`: promise returning `{requestId,status:'rewarded',verified:true,receipt}` only after a genuine rewarded completion. Stable, unique receipt per ad transaction, never per click. `status:'dismissed'` for interstitial completion, other failures must not claim verification. Placement keys `shop`, `extra`, `double`, `win`, `loss`.
+- `getProduct({sku})`: return `{sku,priceLabel}` from the store's localized product metadata; no hardcoded real price.
+- `getEntitlements({sku})`, `purchase({sku})`, `restore({sku})`: return `{status:'verified',verified:true,removeAds:boolean}` only from trusted verified ownership. `pending`, `cancelled`, `error`, `unavailable` do not grant. Recheck on startup and foreground. Resolve only once, handle refunds and revocations, implement secure verification and acknowledgement/finish where required. `verified:true` is an adapter contract, not cryptographic proof by itself.
+- Serialize native full-screen presentations; ensure a timed-out request cannot continue displaying concurrently with a new one. The JS caller has a 120-second timeout and drops stale replies. Implement safe close and recovery with SDK lifecycle events. Pending reward reconciliation after app termination remains mandatory before production.
+
+## Preserve owner-approved balance
+Paid extra cuts $50/$100/$300, max 3 per attempt; voluntary ad grants one extra cut; double first-win reward once; $50 per store ad max 5 per rolling hour. Existing rules for campaign wins, Zen (every third win), loss cooldown, introductory grace and no automatic mid-puzzle ads are unchanged. No ads in custom/shared/editor. Native skips interstitials while provider or verified entitlement state unavailable. Failed attempted interstitials may consume the scheduling counter; tune later only with approved policy. Rewarded ads remain optional and no real money is earned or redeemable.
+
+## Remaining production work
+Choose legally available network and account/payment jurisdiction; verify current Google/Apple terms, ad content ratings, consent/privacy/ATT as applicable, user reporting, age requirements, placement frequency. Use official test IDs, not production ads for developer tests. Verify SDK callbacks, SSV where appropriate, transaction tokens and idempotent backend ledger, app termination/retry, trustworthy time for rolling-hour limit, offline ownership verification/caching, refund/revoke, consent denied, offline/no fill, multiple devices, safe lifecycle. The local receipt list stores up to 2048 IDs and is not tamper-proof; there is no server-side ledger or receipt verification. No real IAP or ads may be enabled in production until these are done. No fictitious account country/address.
+
+References for the implementation stage: https://developers.google.com/admob/android/ssv ; https://developers.google.com/admob/android/rewarded ; https://developer.android.com/google/play/billing/integrate ; https://developer.apple.com/documentation/storekit/offering-completing-and-restoring-in-app-purchases/ . Verify current requirements at that stage.

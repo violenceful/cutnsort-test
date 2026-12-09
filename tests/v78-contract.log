@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: no provider is fail closed
+ok 1 - no provider is fail closed
+  ---
+  duration_ms: 3.518718
+  type: 'test'
+  ...
+# Subtest: valid reward and duplicate receipt
+ok 2 - valid reward and duplicate receipt
+  ---
+  duration_ms: 0.467287
+  type: 'test'
+  ...
+# Subtest: skip, mismatched request, and unverified reward
+ok 3 - skip, mismatched request, and unverified reward
+  ---
+  duration_ms: 0.454655
+  type: 'test'
+  ...
+# Subtest: concurrent calls are blocked
+ok 4 - concurrent calls are blocked
+  ---
+  duration_ms: 0.409584
+  type: 'test'
+  ...
+# Subtest: timeout and exception do not grant reward
+ok 5 - timeout and exception do not grant reward
+  ---
+  duration_ms: 8.94747
+  type: 'test'
+  ...
+# Subtest: only verified entitlement disables interstitial, rewarded unaffected
+ok 6 - only verified entitlement disables interstitial, rewarded unaffected
+  ---
+  duration_ms: 0.810894
+  type: 'test'
+  ...
+# Subtest: pending and cancelled purchase never grant entitlement
+ok 7 - pending and cancelled purchase never grant entitlement
+  ---
+  duration_ms: 0.279655
+  type: 'test'
+  ...
+# Subtest: store price comes from provider, receipt survives serialization
+ok 8 - store price comes from provider, receipt survives serialization
+  ---
+  duration_ms: 1.135674
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.564484

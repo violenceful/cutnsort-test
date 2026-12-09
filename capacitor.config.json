@@ -1,0 +1,10 @@
+{
+  "appId": "com.cutandsort.studio",
+  "appName": "CUT & SORT!",
+  "webDir": "native-web",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native"
+    }
+  }
+}

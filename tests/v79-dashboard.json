@@ -1,0 +1,70 @@
+{
+  "layouts": [
+    [
+      "en",
+      320,
+      568
+    ],
+    [
+      "en",
+      360,
+      800
+    ],
+    [
+      "en",
+      390,
+      844
+    ],
+    [
+      "en",
+      430,
+      932
+    ],
+    [
+      "en",
+      768,
+      1024
+    ],
+    [
+      "en",
+      844,
+      390
+    ],
+    [
+      "ru",
+      320,
+      568
+    ],
+    [
+      "ru",
+      360,
+      800
+    ],
+    [
+      "ru",
+      390,
+      844
+    ],
+    [
+      "ru",
+      430,
+      932
+    ],
+    [
+      "ru",
+      768,
+      1024
+    ],
+    [
+      "ru",
+      844,
+      390
+    ]
+  ],
+  "migration": true,
+  "boundedLogAndTotals": true,
+  "persistedQuality": true,
+  "realUIAdDemoEvent": true,
+  "pageErrors": [],
+  "externalRequests": []
+}

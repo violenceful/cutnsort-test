@@ -1,0 +1,759 @@
+{
+  "version": "7.6.0",
+  "baseline": "7.5.0",
+  "sha256": "7f7dafc9609c74e0a8ee9c042e7e7873f32d5d08f8c84910b972fe4cea8c4292",
+  "bytes": 336797,
+  "unchangedModules": [
+    "ads.js",
+    "adventureui.js",
+    "analytics.js",
+    "audio.js",
+    "core.js",
+    "dom.js",
+    "editor.js",
+    "effects.js",
+    "generator.js",
+    "geometry.js",
+    "input.js",
+    "levels.js",
+    "localization.js",
+    "main.js",
+    "materials.js",
+    "mechanics.js",
+    "modes.js",
+    "palette.js",
+    "random.js",
+    "render.js",
+    "revolution.js",
+    "runtime.js",
+    "samples.js",
+    "session.js",
+    "solver.js",
+    "visualphysics.js",
+    "worldgen.js",
+    "worlds.js"
+  ],
+  "changedModules": [
+    "collections.js",
+    "economy.js",
+    "factory.js",
+    "identity.js",
+    "software3d.js",
+    "storage.js",
+    "ui.js",
+    "webgl.js"
+  ],
+  "regression": {
+    "campaignSample": {
+      "campaign": 1000,
+      "mix": 0,
+      "diagonal": 1000,
+      "usesDiagonal": 952,
+      "certified": 855,
+      "axisInsufficient": 785,
+      "dynamic": 65,
+      "chain": 70,
+      "queue": 95,
+      "full400": 0,
+      "large20": 0,
+      "fallback": 0,
+      "steps": 9844,
+      "unique": 1000,
+      "bands": [
+        {
+          "n": 1000,
+          "par": 9844,
+          "cells": 117404,
+          "diagonal": 1000,
+          "usesDiagonal": 952,
+          "diagonalMoves": 6569,
+          "axisInsufficient": 785,
+          "regions": 15488,
+          "largestShare": 233.98103919930836,
+          "irregular": 928,
+          "avgPar": 9.844,
+          "avgCells": 117.404,
+          "avgRegions": 15.488,
+          "avgLargestShare": 0.23398103919930835,
+          "diagonalMoveShare": 0.6673100365704998
+        }
+      ],
+      "oldCodes": 6,
+      "geometryChecks": 315,
+      "freeform": 495,
+      "holes": 339,
+      "holeCells": 1090,
+      "freeformShapeCount": 495,
+      "ms": 5138
+    },
+    "worldmix": {
+      "mix": 1000,
+      "steps": 18242,
+      "allSolved": true
+    },
+    "totalSolved": 2000,
+    "totalCuts": 28086,
+    "fullCampaign": "not completed; interrupted after 5000 logged levels, separate completed sample of 1000 reported"
+  },
+  "browser": {
+    "brightnessDelta": [
+      21.89,
+      22.41,
+      26.0,
+      23.46,
+      23.08,
+      24.84,
+      21.17,
+      25.96,
+      23.21,
+      20.95,
+      22.58,
+      27.72
+    ],
+    "meanBefore": [
+      133.79532658034924,
+      121.39711081667097,
+      105.3483167370454,
+      104.54625147810506,
+      122.243255215027,
+      101.46574476366997,
+      136.71206397399945,
+      95.01868279324464,
+      119.2499593187373,
+      138.03836067389568,
+      112.4028543965312,
+      86.58661512605003
+    ],
+    "meanAfter": [
+      155.68588027418244,
+      143.80528055890392,
+      131.34345699044155,
+      128.00368321849015,
+      145.32026045477295,
+      126.30903906394857,
+      157.88189665738483,
+      120.97793925148356,
+      142.45764875913048,
+      158.9933141472446,
+      134.97996651409343,
+      114.30623316856189
+    ],
+    "2dUnchanged": true,
+    "graphics": {
+      "mode": "high",
+      "active": false,
+      "backend": "software-raymarch",
+      "failed": true,
+      "revision": 0,
+      "vertices": 0
+    },
+    "layouts": [
+      [
+        "en",
+        320,
+        568,
+        "shop"
+      ],
+      [
+        "en",
+        320,
+        568,
+        "goals"
+      ],
+      [
+        "en",
+        320,
+        568,
+        "factory"
+      ],
+      [
+        "en",
+        390,
+        844,
+        "shop"
+      ],
+      [
+        "en",
+        390,
+        844,
+        "goals"
+      ],
+      [
+        "en",
+        390,
+        844,
+        "factory"
+      ],
+      [
+        "en",
+        430,
+        932,
+        "shop"
+      ],
+      [
+        "en",
+        430,
+        932,
+        "goals"
+      ],
+      [
+        "en",
+        430,
+        932,
+        "factory"
+      ],
+      [
+        "ru",
+        320,
+        568,
+        "shop"
+      ],
+      [
+        "ru",
+        320,
+        568,
+        "goals"
+      ],
+      [
+        "ru",
+        320,
+        568,
+        "factory"
+      ],
+      [
+        "ru",
+        390,
+        844,
+        "shop"
+      ],
+      [
+        "ru",
+        390,
+        844,
+        "goals"
+      ],
+      [
+        "ru",
+        390,
+        844,
+        "factory"
+      ],
+      [
+        "ru",
+        430,
+        932,
+        "shop"
+      ],
+      [
+        "ru",
+        430,
+        932,
+        "goals"
+      ],
+      [
+        "ru",
+        430,
+        932,
+        "factory"
+      ]
+    ],
+    "purchases": true,
+    "goalClaimsOnce": true,
+    "migration": true,
+    "errors": []
+  },
+  "economy": {
+    "goalClaimsOnce": true,
+    "capacity4to8": true,
+    "noNegativeBalances": true,
+    "simulations": [
+      {
+        "scenario": {
+          "name": "casual_no_ads",
+          "levels": 2,
+          "ads": false,
+          "helpEvery": 0,
+          "sessions": 1
+        },
+        "snapshots": [
+          {
+            "day": 1,
+            "levels": 2,
+            "balance": 50,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 0,
+            "earned": {
+              "campaign": 10
+            },
+            "spent": {}
+          },
+          {
+            "day": 7,
+            "levels": 14,
+            "balance": 161,
+            "factory": 1,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 2,
+            "earned": {
+              "campaign": 115,
+              "goals": 50,
+              "passive": 16
+            },
+            "spent": {
+              "factory": 60
+            }
+          },
+          {
+            "day": 30,
+            "levels": 60,
+            "balance": 362,
+            "factory": 6,
+            "hours": 4,
+            "modes": 1,
+            "orders": 5,
+            "goals": 8,
+            "earned": {
+              "campaign": 975,
+              "goals": 560,
+              "passive": 504,
+              "orders": 420
+            },
+            "spent": {
+              "factory": 1787,
+              "modes": 350
+            }
+          },
+          {
+            "day": 90,
+            "levels": 180,
+            "balance": 1216,
+            "factory": 7,
+            "hours": 6,
+            "modes": 4,
+            "orders": 11,
+            "goals": 11,
+            "earned": {
+              "campaign": 4119,
+              "goals": 1760,
+              "passive": 2780,
+              "orders": 1434
+            },
+            "spent": {
+              "factory": 3037,
+              "modes": 3050,
+              "perks": 2650,
+              "themes": 180
+            }
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "name": "regular_no_ads",
+          "levels": 6,
+          "ads": false,
+          "helpEvery": 12,
+          "sessions": 2
+        },
+        "snapshots": [
+          {
+            "day": 1,
+            "levels": 6,
+            "balance": 100,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 1,
+            "earned": {
+              "campaign": 35,
+              "goals": 25
+            },
+            "spent": {}
+          },
+          {
+            "day": 7,
+            "levels": 42,
+            "balance": 494,
+            "factory": 4,
+            "hours": 4,
+            "modes": 0,
+            "orders": 4,
+            "goals": 5,
+            "earned": {
+              "campaign": 595,
+              "goals": 205,
+              "passive": 156,
+              "orders": 290
+            },
+            "spent": {
+              "factory": 597,
+              "help": 195
+            }
+          },
+          {
+            "day": 30,
+            "levels": 180,
+            "balance": 1065,
+            "factory": 7,
+            "hours": 5,
+            "modes": 4,
+            "orders": 11,
+            "goals": 11,
+            "earned": {
+              "campaign": 4119,
+              "goals": 1760,
+              "passive": 1765,
+              "orders": 1401
+            },
+            "spent": {
+              "factory": 3037,
+              "help": 1383,
+              "modes": 3050,
+              "perks": 550
+            }
+          },
+          {
+            "day": 90,
+            "levels": 540,
+            "balance": 590,
+            "factory": 9,
+            "hours": 7,
+            "modes": 7,
+            "orders": 27,
+            "goals": 14,
+            "earned": {
+              "campaign": 14048,
+              "goals": 2760,
+              "passive": 8165,
+              "orders": 5518
+            },
+            "spent": {
+              "factory": 7362,
+              "help": 4299,
+              "modes": 10350,
+              "perks": 6400,
+              "themes": 1530
+            }
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "name": "active_optional_ads",
+          "levels": 15,
+          "ads": true,
+          "helpEvery": 8,
+          "sessions": 3
+        },
+        "snapshots": [
+          {
+            "day": 1,
+            "levels": 15,
+            "balance": 100,
+            "factory": 3,
+            "hours": 4,
+            "modes": 0,
+            "orders": 1,
+            "goals": 3,
+            "earned": {
+              "campaign": 125,
+              "rewarded_double": 25,
+              "shop_ads": 100,
+              "goals": 80,
+              "passive": 20,
+              "orders": 35
+            },
+            "spent": {
+              "factory": 325
+            }
+          },
+          {
+            "day": 7,
+            "levels": 105,
+            "balance": 418,
+            "factory": 7,
+            "hours": 4,
+            "modes": 3,
+            "orders": 8,
+            "goals": 11,
+            "earned": {
+              "campaign": 2204,
+              "rewarded_double": 522,
+              "shop_ads": 700,
+              "goals": 1760,
+              "passive": 484,
+              "orders": 825
+            },
+            "spent": {
+              "factory": 3037,
+              "help": 1230,
+              "modes": 1850
+            }
+          },
+          {
+            "day": 30,
+            "levels": 450,
+            "balance": 2568,
+            "factory": 9,
+            "hours": 7,
+            "modes": 6,
+            "orders": 23,
+            "goals": 13,
+            "earned": {
+              "campaign": 11551,
+              "rewarded_double": 2297,
+              "shop_ads": 3000,
+              "goals": 2260,
+              "passive": 3647,
+              "orders": 4173
+            },
+            "spent": {
+              "factory": 7362,
+              "help": 5708,
+              "modes": 7350,
+              "perks": 3800,
+              "themes": 180
+            }
+          },
+          {
+            "day": 90,
+            "levels": 1350,
+            "balance": 862,
+            "factory": 15,
+            "hours": 8,
+            "modes": 10,
+            "orders": 65,
+            "goals": 17,
+            "earned": {
+              "campaign": 38295,
+              "rewarded_double": 7310,
+              "shop_ads": 9000,
+              "goals": 4310,
+              "passive": 17477,
+              "orders": 20615
+            },
+            "spent": {
+              "factory": 39977,
+              "help": 16628,
+              "modes": 25350,
+              "perks": 10900,
+              "themes": 3330
+            }
+          }
+        ]
+      },
+      {
+        "scenario": {
+          "name": "inactive",
+          "levels": 0,
+          "ads": false,
+          "helpEvery": 0,
+          "sessions": 1
+        },
+        "snapshots": [
+          {
+            "day": 1,
+            "levels": 0,
+            "balance": 40,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 0,
+            "earned": {},
+            "spent": {}
+          },
+          {
+            "day": 7,
+            "levels": 0,
+            "balance": 40,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 0,
+            "earned": {},
+            "spent": {}
+          },
+          {
+            "day": 30,
+            "levels": 0,
+            "balance": 40,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 0,
+            "earned": {},
+            "spent": {}
+          },
+          {
+            "day": 90,
+            "levels": 0,
+            "balance": 40,
+            "factory": 0,
+            "hours": 4,
+            "modes": 0,
+            "orders": 0,
+            "goals": 0,
+            "earned": {},
+            "spent": {}
+          }
+        ]
+      }
+    ]
+  },
+  "rewardBoundaries": {
+    "boundaries": [
+      [
+        1,
+        5
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        50,
+        10
+      ],
+      [
+        51,
+        20
+      ],
+      [
+        100,
+        20
+      ],
+      [
+        101,
+        25
+      ],
+      [
+        1000,
+        25
+      ],
+      [
+        1001,
+        30
+      ],
+      [
+        2000,
+        30
+      ],
+      [
+        2001,
+        40
+      ],
+      [
+        3000,
+        40
+      ],
+      [
+        3001,
+        50
+      ],
+      [
+        4000,
+        50
+      ],
+      [
+        4001,
+        60
+      ],
+      [
+        5000,
+        60
+      ],
+      [
+        5001,
+        70
+      ],
+      [
+        6000,
+        70
+      ],
+      [
+        6001,
+        80
+      ],
+      [
+        7000,
+        80
+      ],
+      [
+        7001,
+        90
+      ],
+      [
+        8000,
+        90
+      ],
+      [
+        8001,
+        100
+      ],
+      [
+        9000,
+        100
+      ],
+      [
+        9001,
+        110
+      ],
+      [
+        10000,
+        110
+      ]
+    ],
+    "bonus": "after 100: max(0,floor((par-5)/5)), capped at 10",
+    "baseTotal": 653975,
+    "replayNoReward": true,
+    "doubleOnce": true
+  },
+  "adTests": {
+    "passed": true,
+    "prices": [
+      50,
+      100,
+      300
+    ],
+    "shop": "5/rolling hour",
+    "double": "once",
+    "interstitial": "zen 3 wins, loss cooldown, normal 5 wins",
+    "modePrices": {
+      "daily": 350,
+      "bonus": 600,
+      "zen": 900,
+      "weekly": 1200,
+      "endless": 1800,
+      "worldmix": 2500,
+      "flow": 3000,
+      "master": 4000,
+      "lab": 5000,
+      "editor": 6000
+    }
+  },
+  "physicsTests": {
+    "crossGroupCollision": true,
+    "sameGroupNoRepulsion": true,
+    "deterministicAtEqualSteps": true,
+    "finite": true
+  },
+  "limits": [
+    "Chromium used software raymarch; WebGL2 hardware unavailable",
+    "Native shader compiler unavailable: libGLESv2.so.2 missing",
+    "No physical device or live audience data",
+    "Simulated scenarios assume level completions and predefined spending, not user predictions"
+  ]
+}

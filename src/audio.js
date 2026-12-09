@@ -1,0 +1,28 @@
+// Original synthesized ASMR; separate mixer buses, bounded volume, no network.
+import { sampleData } from './samples.js';
+import { material, materialSpecs } from './materials.js';
+import { profile } from './storage.js';
+import { $runtime } from './runtime.js';
+export let audio;
+let master, buses, ambient, noise;
+const decodedSamples={}, audioStats={loaded:0,played:0,errors:0};let activeSamples=0;
+export function sampleInfo(){return {...audioStats,available:Object.keys(sampleData).length};}
+function decodeSamples(){for(let [k,v] of Object.entries(sampleData)){let buf=Uint8Array.from(atob(v),c=>c.charCodeAt(0)).buffer;audio.decodeAudioData(buf).then(b=>{decodedSamples[k]=b;audioStats.loaded++;}).catch(()=>audioStats.errors++);}}
+function playSample(k,vol,rate,bus,t,pan=0){let b=decodedSamples[k];if(!b||activeSamples>=6)return false;let s=audio.createBufferSource(),g=audio.createGain();s.buffer=b;s.playbackRate.value=rate*(.94+Math.random()*.12);g.gain.value=vol;s.connect(g);if(audio.createStereoPanner){let p=audio.createStereoPanner();p.pan.value=pan;g.connect(p).connect(buses[bus]);}else g.connect(buses[bus]);activeSamples++;s.onended=()=>activeSamples--;s.start(t);audioStats.played++;return true;}
+
+function initAudio(){if(!audio){audio=new(window.AudioContext||window.webkitAudioContext)();master=audio.createDynamicsCompressor();master.threshold.value=-16;master.ratio.value=5;master.connect(audio.destination);buses={};for(let k of ['asmr','ui','music']){buses[k]=audio.createGain();buses[k].connect(master);}noise=audio.createBuffer(1,audio.sampleRate,audio.sampleRate);let d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;decodeSamples();}if(audio.state==='suspended')audio.resume().catch(()=>{});}
+export function syncAudio(){if(!audio)return;let t=audio.currentTime;for(let k of ['asmr','ui','music'])buses[k].gain.setTargetAtTime(profile.settings.sound?(profile.settings[k]??(k==='music'?0:70))/100:0,t,.045);if(profile.settings.sound&&profile.settings.music>0&&!ambient){ambient=[130.81,196,261.63,329.63].map((f,i)=>{let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.012/(i+1);o.connect(g).connect(buses.music);o.start();return o;});}else if(ambient&&(!profile.settings.sound||!profile.settings.music)){ambient.forEach(o=>o.stop());ambient=null;}}
+function tick(f,to,len,vol,at,bus='asmr',type='sine'){let o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(f,at);o.frequency.exponentialRampToValueAtTime(Math.max(30,to),at+len);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(vol,at+.008);g.gain.exponentialRampToValueAtTime(.0001,at+len);o.connect(g).connect(buses[bus]);o.start(at);o.stop(at+len+.01);}
+function texture(freq,len,vol,at,Q=.9,type='bandpass'){let s=audio.createBufferSource(),f=audio.createBiquadFilter(),g=audio.createGain();s.buffer=noise;f.type=type;f.frequency.setValueAtTime(freq,at);f.frequency.exponentialRampToValueAtTime(Math.max(100,freq*.45),at+len);f.Q.value=Q;g.gain.setValueAtTime(.001,at);g.gain.linearRampToValueAtTime(vol,at+.013);g.gain.exponentialRampToValueAtTime(.0001,at+len);s.connect(f).connect(g).connect(buses.asmr);s.start(at,Math.random()*.4,len+.01);}
+// Original procedural Foley, not recorded material samples.
+const foley75=[
+ [220, .16, 300, .055], [2900,.08,1250,.04], [4500,.09,1750,.05], [700,.22,115,.04],
+ [1300,.16,220,.025], [1700,.11,310,.045], [5900,.075,2300,.035], [980,.13,160,.04],
+ [2300,.075,480,.045], [4200,.12,1450,.04], [3200,.12,880,.035], [450,.18,95,.04]
+];
+function foleyCut75(m,t,count){let [f,len,tone,vol]=foley75[m]||foley75[0],n=Math.min(4,Math.max(1,Math.ceil(Math.log2(count+1))));for(let i=0;i<n;i++){let at=t+i*.021,rate=.8+Math.random()*.4;texture(f*rate,len*(.8+Math.random()*.2),vol,at,m===3?0.65:1.6,m===3?'lowpass':'bandpass');if(m!==3)tick(tone*rate,Math.max(35,tone*.63),Math.max(.055,len*.75),vol*.55,at);}}
+let lastLand=0;
+export function sound(kind,count=1,mat=material()){if(!profile.settings.sound||$runtime.nativeInactive)return;try{initAudio();syncAudio();let t=audio.currentTime,m=mat,p=materialSpecs[m],f=p.freq*(.9+Math.random()*.2);if(kind==='frost'){texture(2100,.075,.09,t,2.1);tick(1480,980,.12,.028,t+.015);return;}if(kind==='touch'){if([0,3,4].includes(m))playSample('heartbeat',.12,1.9,'asmr',t);tick(170,110,.07,.045,t);return;}if(kind==='ui'){if(!playSample('ui-click',.32,1,'ui',t))tick(540,390,.075,.075,t,'ui');return;}if(kind==='cut'){foleyCut75(m,t,count);if([1,2,5,6,8,9].includes(m))playSample('ui-click',.13,.77+m*.04,'asmr',t);texture(f,m===3?.24:.15,.22,t,m===2||m===6||m===9?3:.8,m===3?'lowpass':'bandpass');if(m===0){tick(250,70,.15,.13,t);tick(370,140,.1,.045,t+.03);}else if(m===2||m===6||m===9){[1,1.48,2.1].forEach((a,i)=>tick(720*a,650*a,.28,.05/(i+1),t+i*.018));}else{for(let i=0;i<4;i++)texture(f*(.8+i*.18),.055,.10,t+i*.032,1.2);}}else if(kind==='sort'){if(t-lastLand<.055)return;lastLand=t;playSample([0,3,4].includes(m)?'heartbeat':'powerup-drop',.14,[0,3,4].includes(m)?1.8:1.05,'asmr',t,Math.random()*.5-.25);tick(300+Math.min(count,8)*40,180,.11,.08,t);if(m===2||m===6||m===9)tick(1300,950,.19,.04,t);else texture(f*.7,.075,.065,t);}else if(kind==='win'){[523.25,659.25,783.99,1046.5].forEach((f,i)=>tick(f,f,.25,.085,t+i*.085,'ui','triangle'));}else if(kind==='reward'){[660,880,1320].forEach((f,i)=>tick(f,f,.19,.06,t+i*.045,'ui'));}}catch(e){}}
+export function vibrate(n){if(profile.settings.vibration&&!$runtime.nativeInactive)try{if(globalThis.CSNative)void globalThis.CSNative.haptic(n);else navigator.vibrate?.(n)}catch(e){}}
+
+document.addEventListener('visibilitychange',()=>{if(audio&&document.hidden)audio.suspend().catch(()=>{});});

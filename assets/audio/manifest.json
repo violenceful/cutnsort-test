@@ -1,0 +1,36 @@
+{
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified": "2026-12-07",
+  "source_credits": "https://github.com/manuel-palacio/brickstorm/blob/main/CREDITS.md",
+  "samples": [
+    {
+      "file": "ui-click.mp3",
+      "name": "click_001.ogg",
+      "author": "Kenney",
+      "original_pack": "https://kenney.nl/assets/interface-sounds",
+      "source": "https://github.com/manuel-palacio/brickstorm/blob/main/public/audio/ui-click.mp3",
+      "git_blob_sha1": "681a39d011355582fc2620cb181ed8682d2c5910",
+      "processing": "MP3 conversion by brickstorm; identical bytes; game applies gain and rate"
+    },
+    {
+      "file": "powerup-drop.mp3",
+      "name": "drop_002.ogg",
+      "author": "Kenney",
+      "original_pack": "https://kenney.nl/assets/interface-sounds",
+      "source": "https://github.com/manuel-palacio/brickstorm/blob/main/public/audio/powerup-drop.mp3",
+      "git_blob_sha1": "ea5642d00df40d960d20ceb9b7e2c6003705834d",
+      "processing": "MP3 conversion by brickstorm; identical bytes; game applies gain and rate"
+    },
+    {
+      "file": "heartbeat.mp3",
+      "name": "impactSoft_heavy_001.ogg",
+      "author": "Kenney",
+      "original_pack": "https://kenney.nl/assets/impact-sounds",
+      "source": "https://github.com/manuel-palacio/brickstorm/blob/main/public/audio/heartbeat.mp3",
+      "git_blob_sha1": "5c3bfd747772074c17c5681a7bc09cd9e9603d3c",
+      "processing": "Pitch 0.42x and lowpass + MP3 conversion by brickstorm; identical bytes; game uses as soft contact accent"
+    }
+  ],
+  "limitations": "Three verified CC0 effects (two interface, one processed soft impact). No confirmed material recordings bundled. Freesound originals require login; direct Kenney archive and npm downloads blocked in environment."
+}

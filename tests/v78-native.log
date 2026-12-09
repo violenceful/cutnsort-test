@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: new native profile / save / reload
+ok 1 - new native profile / save / reload
+  ---
+  duration_ms: 1.442806
+  type: 'test'
+  ...
+# Subtest: native newer than local, restore missing localStorage
+ok 2 - native newer than local, restore missing localStorage
+  ---
+  duration_ms: 0.277304
+  type: 'test'
+  ...
+# Subtest: local journal newer after process stopped
+ok 3 - local journal newer after process stopped
+  ---
+  duration_ms: 0.511777
+  type: 'test'
+  ...
+# Subtest: rapid writes serialized / last write wins
+ok 4 - rapid writes serialized / last write wins
+  ---
+  duration_ms: 0.815797
+  type: 'test'
+  ...
+# Subtest: failure retains last snapshot and can retry
+ok 5 - failure retains last snapshot and can retry
+  ---
+  duration_ms: 0.351243
+  type: 'test'
+  ...
+# Subtest: unavailable localStorage still loads and saves native
+ok 6 - unavailable localStorage still loads and saves native
+  ---
+  duration_ms: 0.259933
+  type: 'test'
+  ...
+# Subtest: failed native read / malformed native save does not reset
+ok 7 - failed native read / malformed native save does not reset
+  ---
+  duration_ms: 0.543134
+  type: 'test'
+  ...
+# Subtest: legacy web save imported in same origin, invalid saves rejected
+ok 8 - legacy web save imported in same origin, invalid saves rejected
+  ---
+  duration_ms: 0.262274
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 72.534905

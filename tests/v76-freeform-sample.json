@@ -1,0 +1,42 @@
+{
+  "campaign": 1000,
+  "mix": 0,
+  "diagonal": 1000,
+  "usesDiagonal": 952,
+  "certified": 855,
+  "axisInsufficient": 785,
+  "dynamic": 65,
+  "chain": 70,
+  "queue": 95,
+  "full400": 0,
+  "large20": 0,
+  "fallback": 0,
+  "steps": 9844,
+  "unique": 1000,
+  "bands": [
+    {
+      "n": 1000,
+      "par": 9844,
+      "cells": 117404,
+      "diagonal": 1000,
+      "usesDiagonal": 952,
+      "diagonalMoves": 6569,
+      "axisInsufficient": 785,
+      "regions": 15488,
+      "largestShare": 233.98103919930836,
+      "irregular": 928,
+      "avgPar": 9.844,
+      "avgCells": 117.404,
+      "avgRegions": 15.488,
+      "avgLargestShare": 0.23398103919930835,
+      "diagonalMoveShare": 0.6673100365704998
+    }
+  ],
+  "oldCodes": 6,
+  "geometryChecks": 315,
+  "freeform": 495,
+  "holes": 339,
+  "holeCells": 1090,
+  "freeformShapeCount": 495,
+  "ms": 5138
+}

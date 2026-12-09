@@ -1,0 +1,1098 @@
+{
+  "version": "7.9.0",
+  "baseline": "7.8.0",
+  "sha256": "45b7444995edcfb4337edebabb37a921d751f86e71836941e7fdc5547a3f355c",
+  "bytes": 352898,
+  "moduleComparison": {
+    "unchanged": [
+      "ads.js",
+      "adventureui.js",
+      "audio.js",
+      "collections.js",
+      "core.js",
+      "dom.js",
+      "economy.js",
+      "editor.js",
+      "effects.js",
+      "factory.js",
+      "generator.js",
+      "geometry.js",
+      "input.js",
+      "levels.js",
+      "localization.js",
+      "materials.js",
+      "mechanics.js",
+      "modes.js",
+      "monetization.js",
+      "palette.js",
+      "random.js",
+      "revolution.js",
+      "runtime.js",
+      "samples.js",
+      "software3d.js",
+      "solver.js",
+      "visualphysics.js",
+      "webgl.js",
+      "worldgen.js",
+      "worlds.js"
+    ],
+    "changed": [
+      "analytics.js",
+      "identity.js",
+      "main.js",
+      "render.js",
+      "session.js",
+      "storage.js",
+      "ui.js"
+    ],
+    "new": [
+      "quality.js"
+    ]
+  },
+  "fullRegression": {
+    "campaign": 10000,
+    "mix": 1000,
+    "diagonal": 11000,
+    "usesDiagonal": 10702,
+    "certified": 10398,
+    "axisInsufficient": 9524,
+    "dynamic": 522,
+    "chain": 874,
+    "queue": 1142,
+    "full400": 222,
+    "large20": 2096,
+    "fallback": 0,
+    "steps": 191992,
+    "unique": 10000,
+    "bands": [
+      {
+        "n": 1000,
+        "par": 9844,
+        "cells": 117404,
+        "diagonal": 1000,
+        "usesDiagonal": 952,
+        "diagonalMoves": 6569,
+        "axisInsufficient": 785,
+        "regions": 15488,
+        "largestShare": 233.98103919930836,
+        "irregular": 928,
+        "avgPar": 9.844,
+        "avgCells": 117.404,
+        "avgRegions": 15.488,
+        "avgLargestShare": 0.23398103919930835,
+        "diagonalMoveShare": 0.6673100365704998
+      },
+      {
+        "n": 1000,
+        "par": 12138,
+        "cells": 170628,
+        "diagonal": 1000,
+        "usesDiagonal": 969,
+        "diagonalMoves": 7922,
+        "axisInsufficient": 871,
+        "regions": 19550,
+        "largestShare": 200.25542369276712,
+        "irregular": 938,
+        "avgPar": 12.138,
+        "avgCells": 170.628,
+        "avgRegions": 19.55,
+        "avgLargestShare": 0.20025542369276714,
+        "diagonalMoveShare": 0.6526610644257703
+      },
+      {
+        "n": 1000,
+        "par": 13795,
+        "cells": 192122,
+        "diagonal": 1000,
+        "usesDiagonal": 973,
+        "diagonalMoves": 8986,
+        "axisInsufficient": 875,
+        "regions": 22871,
+        "largestShare": 184.97907663122692,
+        "irregular": 941,
+        "avgPar": 13.795,
+        "avgCells": 192.122,
+        "avgRegions": 22.871,
+        "avgLargestShare": 0.18497907663122692,
+        "diagonalMoveShare": 0.6513954331279449
+      },
+      {
+        "n": 1000,
+        "par": 15252,
+        "cells": 191963,
+        "diagonal": 1000,
+        "usesDiagonal": 975,
+        "diagonalMoves": 10066,
+        "axisInsufficient": 871,
+        "regions": 26225,
+        "largestShare": 169.8399455390515,
+        "irregular": 939,
+        "avgPar": 15.252,
+        "avgCells": 191.963,
+        "avgRegions": 26.225,
+        "avgLargestShare": 0.16983994553905152,
+        "diagonalMoveShare": 0.6599790191450302
+      },
+      {
+        "n": 1000,
+        "par": 16701,
+        "cells": 190294,
+        "diagonal": 1000,
+        "usesDiagonal": 974,
+        "diagonalMoves": 11065,
+        "axisInsufficient": 871,
+        "regions": 29217,
+        "largestShare": 162.4884801718751,
+        "irregular": 942,
+        "avgPar": 16.701,
+        "avgCells": 190.294,
+        "avgRegions": 29.217,
+        "avgLargestShare": 0.1624884801718751,
+        "diagonalMoveShare": 0.6625351775342794
+      },
+      {
+        "n": 1000,
+        "par": 18435,
+        "cells": 191364,
+        "diagonal": 1000,
+        "usesDiagonal": 972,
+        "diagonalMoves": 12348,
+        "axisInsufficient": 872,
+        "regions": 33467,
+        "largestShare": 151.35808969610926,
+        "irregular": 938,
+        "avgPar": 18.435,
+        "avgCells": 191.364,
+        "avgRegions": 33.467,
+        "avgLargestShare": 0.15135808969610925,
+        "diagonalMoveShare": 0.6698128559804719
+      },
+      {
+        "n": 1000,
+        "par": 19982,
+        "cells": 196219,
+        "diagonal": 1000,
+        "usesDiagonal": 979,
+        "diagonalMoves": 13243,
+        "axisInsufficient": 881,
+        "regions": 37485,
+        "largestShare": 139.45971594064363,
+        "irregular": 947,
+        "avgPar": 19.982,
+        "avgCells": 196.219,
+        "avgRegions": 37.485,
+        "avgLargestShare": 0.13945971594064363,
+        "diagonalMoveShare": 0.6627464718246422
+      },
+      {
+        "n": 1000,
+        "par": 21241,
+        "cells": 191247,
+        "diagonal": 1000,
+        "usesDiagonal": 979,
+        "diagonalMoves": 13839,
+        "axisInsufficient": 875,
+        "regions": 40966,
+        "largestShare": 133.23067157862073,
+        "irregular": 943,
+        "avgPar": 21.241,
+        "avgCells": 191.247,
+        "avgRegions": 40.966,
+        "avgLargestShare": 0.13323067157862073,
+        "diagonalMoveShare": 0.6515229979756132
+      },
+      {
+        "n": 1000,
+        "par": 22539,
+        "cells": 192531,
+        "diagonal": 1000,
+        "usesDiagonal": 977,
+        "diagonalMoves": 14446,
+        "axisInsufficient": 878,
+        "regions": 44561,
+        "largestShare": 126.00501031842596,
+        "irregular": 943,
+        "avgPar": 22.539,
+        "avgCells": 192.531,
+        "avgRegions": 44.561,
+        "avgLargestShare": 0.12600501031842595,
+        "diagonalMoveShare": 0.6409334930564798
+      },
+      {
+        "n": 1000,
+        "par": 23823,
+        "cells": 192853,
+        "diagonal": 1000,
+        "usesDiagonal": 977,
+        "diagonalMoves": 15162,
+        "axisInsufficient": 875,
+        "regions": 48099,
+        "largestShare": 121.51066328867732,
+        "irregular": 942,
+        "avgPar": 23.823,
+        "avgCells": 192.853,
+        "avgRegions": 48.099,
+        "avgLargestShare": 0.12151066328867732,
+        "diagonalMoveShare": 0.6364437728245813
+      }
+    ],
+    "oldCodes": 58,
+    "geometryChecks": 4477,
+    "freeform": 6038,
+    "holes": 4226,
+    "holeCells": 18931,
+    "freeformShapeCount": 6038,
+    "ms": 61593
+  },
+  "browserCampaign": {
+    "levels": [
+      {
+        "level": 1,
+        "moves": 1,
+        "ice": false,
+        "lab": false
+      },
+      {
+        "level": 2,
+        "moves": 1,
+        "ice": false,
+        "lab": false
+      },
+      {
+        "level": 3,
+        "moves": 3,
+        "ice": false,
+        "lab": false
+      },
+      {
+        "level": 4,
+        "moves": 2,
+        "ice": false,
+        "lab": false
+      },
+      {
+        "level": 5,
+        "moves": 3,
+        "ice": false,
+        "lab": false
+      },
+      {
+        "level": 6,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 7,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 8,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 9,
+        "moves": 4,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 10,
+        "moves": 1,
+        "ice": false,
+        "lab": true
+      },
+      {
+        "level": 11,
+        "moves": 2,
+        "ice": false,
+        "lab": true
+      },
+      {
+        "level": 12,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 13,
+        "moves": 4,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 14,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 15,
+        "moves": 5,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 16,
+        "moves": 7,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 17,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 18,
+        "moves": 4,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 19,
+        "moves": 2,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 20,
+        "moves": 3,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 21,
+        "moves": 4,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 22,
+        "moves": 2,
+        "ice": false,
+        "lab": true
+      },
+      {
+        "level": 23,
+        "moves": 6,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 24,
+        "moves": 4,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 25,
+        "moves": 6,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 26,
+        "moves": 3,
+        "ice": false,
+        "lab": true
+      },
+      {
+        "level": 27,
+        "moves": 5,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 28,
+        "moves": 5,
+        "ice": true,
+        "lab": false
+      },
+      {
+        "level": 29,
+        "moves": 2,
+        "ice": false,
+        "lab": true
+      },
+      {
+        "level": 30,
+        "moves": 1,
+        "ice": false,
+        "lab": false
+      }
+    ],
+    "layouts": [
+      {
+        "lang": "en",
+        "w": 320,
+        "h": 568,
+        "playBottom": 407.3
+      },
+      {
+        "lang": "en",
+        "w": 360,
+        "h": 800,
+        "playBottom": 616.1
+      },
+      {
+        "lang": "en",
+        "w": 390,
+        "h": 844,
+        "playBottom": 651.1
+      },
+      {
+        "lang": "en",
+        "w": 430,
+        "h": 932,
+        "playBottom": 739.1
+      },
+      {
+        "lang": "en",
+        "w": 768,
+        "h": 1024,
+        "playBottom": 831.1
+      },
+      {
+        "lang": "en",
+        "w": 844,
+        "h": 390,
+        "playBottom": 257
+      },
+      {
+        "lang": "ru",
+        "w": 320,
+        "h": 568,
+        "playBottom": 404.8
+      },
+      {
+        "lang": "ru",
+        "w": 360,
+        "h": 800,
+        "playBottom": 612.3
+      },
+      {
+        "lang": "ru",
+        "w": 390,
+        "h": 844,
+        "playBottom": 647.3
+      },
+      {
+        "lang": "ru",
+        "w": 430,
+        "h": 932,
+        "playBottom": 735.3
+      },
+      {
+        "lang": "ru",
+        "w": 768,
+        "h": 1024,
+        "playBottom": 827.3
+      },
+      {
+        "lang": "ru",
+        "w": 844,
+        "h": 390,
+        "playBottom": 257
+      }
+    ],
+    "localeAuto": true,
+    "graphicsPreference": true,
+    "analyticsEarlyCampaign": true,
+    "progress": 30,
+    "milestones": true,
+    "earlyLossNoAd": true,
+    "lateLossAd": true,
+    "persistence": true,
+    "englishModals": 6,
+    "pageErrors": [],
+    "externalRequests": []
+  },
+  "browserDashboard": {
+    "layouts": [
+      [
+        "en",
+        320,
+        568
+      ],
+      [
+        "en",
+        360,
+        800
+      ],
+      [
+        "en",
+        390,
+        844
+      ],
+      [
+        "en",
+        430,
+        932
+      ],
+      [
+        "en",
+        768,
+        1024
+      ],
+      [
+        "en",
+        844,
+        390
+      ],
+      [
+        "ru",
+        320,
+        568
+      ],
+      [
+        "ru",
+        360,
+        800
+      ],
+      [
+        "ru",
+        390,
+        844
+      ],
+      [
+        "ru",
+        430,
+        932
+      ],
+      [
+        "ru",
+        768,
+        1024
+      ],
+      [
+        "ru",
+        844,
+        390
+      ]
+    ],
+    "migration": true,
+    "boundedLogAndTotals": true,
+    "persistedQuality": true,
+    "realUIAdDemoEvent": true,
+    "pageErrors": [],
+    "externalRequests": []
+  },
+  "browserMonetization": {
+    "web_demo_reward": true,
+    "web_no_fake_purchase": true,
+    "native_no_provider_no_reward": true,
+    "mock_reward_once": true,
+    "receipt_replay_after_restart": true,
+    "cancel_no_reward": true,
+    "mock_purchase_restore": true,
+    "rewarded_after_remove_ads": true,
+    "page_errors": []
+  },
+  "unitTests": {
+    "quality": 12,
+    "nativeAndMonetization": 16,
+    "rewards": {
+      "boundaries": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          50,
+          10
+        ],
+        [
+          51,
+          20
+        ],
+        [
+          100,
+          20
+        ],
+        [
+          101,
+          25
+        ],
+        [
+          1000,
+          25
+        ],
+        [
+          1001,
+          30
+        ],
+        [
+          2000,
+          30
+        ],
+        [
+          2001,
+          40
+        ],
+        [
+          3000,
+          40
+        ],
+        [
+          3001,
+          50
+        ],
+        [
+          4000,
+          50
+        ],
+        [
+          4001,
+          60
+        ],
+        [
+          5000,
+          60
+        ],
+        [
+          5001,
+          70
+        ],
+        [
+          6000,
+          70
+        ],
+        [
+          6001,
+          80
+        ],
+        [
+          7000,
+          80
+        ],
+        [
+          7001,
+          90
+        ],
+        [
+          8000,
+          90
+        ],
+        [
+          8001,
+          100
+        ],
+        [
+          9000,
+          100
+        ],
+        [
+          9001,
+          110
+        ],
+        [
+          10000,
+          110
+        ]
+      ],
+      "bonus": "after 100: max(0,floor((par-5)/5)), capped at 10",
+      "baseTotal": 653975,
+      "replayNoReward": true,
+      "doubleOnce": true
+    },
+    "economy": {
+      "goalClaimsOnce": true,
+      "capacity4to8": true,
+      "noNegativeBalances": true,
+      "simulations": [
+        {
+          "scenario": {
+            "name": "casual_no_ads",
+            "levels": 2,
+            "ads": false,
+            "helpEvery": 0,
+            "sessions": 1
+          },
+          "snapshots": [
+            {
+              "day": 1,
+              "levels": 2,
+              "balance": 50,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 0,
+              "earned": {
+                "campaign": 10
+              },
+              "spent": {}
+            },
+            {
+              "day": 7,
+              "levels": 14,
+              "balance": 161,
+              "factory": 1,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 2,
+              "earned": {
+                "campaign": 115,
+                "goals": 50,
+                "passive": 16
+              },
+              "spent": {
+                "factory": 60
+              }
+            },
+            {
+              "day": 30,
+              "levels": 60,
+              "balance": 362,
+              "factory": 6,
+              "hours": 4,
+              "modes": 1,
+              "orders": 5,
+              "goals": 8,
+              "earned": {
+                "campaign": 975,
+                "goals": 560,
+                "passive": 504,
+                "orders": 420
+              },
+              "spent": {
+                "factory": 1787,
+                "modes": 350
+              }
+            },
+            {
+              "day": 90,
+              "levels": 180,
+              "balance": 1216,
+              "factory": 7,
+              "hours": 6,
+              "modes": 4,
+              "orders": 11,
+              "goals": 11,
+              "earned": {
+                "campaign": 4119,
+                "goals": 1760,
+                "passive": 2780,
+                "orders": 1434
+              },
+              "spent": {
+                "factory": 3037,
+                "modes": 3050,
+                "perks": 2650,
+                "themes": 180
+              }
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "regular_no_ads",
+            "levels": 6,
+            "ads": false,
+            "helpEvery": 12,
+            "sessions": 2
+          },
+          "snapshots": [
+            {
+              "day": 1,
+              "levels": 6,
+              "balance": 100,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 1,
+              "earned": {
+                "campaign": 35,
+                "goals": 25
+              },
+              "spent": {}
+            },
+            {
+              "day": 7,
+              "levels": 42,
+              "balance": 494,
+              "factory": 4,
+              "hours": 4,
+              "modes": 0,
+              "orders": 4,
+              "goals": 5,
+              "earned": {
+                "campaign": 595,
+                "goals": 205,
+                "passive": 156,
+                "orders": 290
+              },
+              "spent": {
+                "factory": 597,
+                "help": 195
+              }
+            },
+            {
+              "day": 30,
+              "levels": 180,
+              "balance": 1065,
+              "factory": 7,
+              "hours": 5,
+              "modes": 4,
+              "orders": 11,
+              "goals": 11,
+              "earned": {
+                "campaign": 4119,
+                "goals": 1760,
+                "passive": 1765,
+                "orders": 1401
+              },
+              "spent": {
+                "factory": 3037,
+                "help": 1383,
+                "modes": 3050,
+                "perks": 550
+              }
+            },
+            {
+              "day": 90,
+              "levels": 540,
+              "balance": 590,
+              "factory": 9,
+              "hours": 7,
+              "modes": 7,
+              "orders": 27,
+              "goals": 14,
+              "earned": {
+                "campaign": 14048,
+                "goals": 2760,
+                "passive": 8165,
+                "orders": 5518
+              },
+              "spent": {
+                "factory": 7362,
+                "help": 4299,
+                "modes": 10350,
+                "perks": 6400,
+                "themes": 1530
+              }
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "active_optional_ads",
+            "levels": 15,
+            "ads": true,
+            "helpEvery": 8,
+            "sessions": 3
+          },
+          "snapshots": [
+            {
+              "day": 1,
+              "levels": 15,
+              "balance": 100,
+              "factory": 3,
+              "hours": 4,
+              "modes": 0,
+              "orders": 1,
+              "goals": 3,
+              "earned": {
+                "campaign": 125,
+                "rewarded_double": 25,
+                "shop_ads": 100,
+                "goals": 80,
+                "passive": 20,
+                "orders": 35
+              },
+              "spent": {
+                "factory": 325
+              }
+            },
+            {
+              "day": 7,
+              "levels": 105,
+              "balance": 418,
+              "factory": 7,
+              "hours": 4,
+              "modes": 3,
+              "orders": 8,
+              "goals": 11,
+              "earned": {
+                "campaign": 2204,
+                "rewarded_double": 522,
+                "shop_ads": 700,
+                "goals": 1760,
+                "passive": 484,
+                "orders": 825
+              },
+              "spent": {
+                "factory": 3037,
+                "help": 1230,
+                "modes": 1850
+              }
+            },
+            {
+              "day": 30,
+              "levels": 450,
+              "balance": 2568,
+              "factory": 9,
+              "hours": 7,
+              "modes": 6,
+              "orders": 23,
+              "goals": 13,
+              "earned": {
+                "campaign": 11551,
+                "rewarded_double": 2297,
+                "shop_ads": 3000,
+                "goals": 2260,
+                "passive": 3647,
+                "orders": 4173
+              },
+              "spent": {
+                "factory": 7362,
+                "help": 5708,
+                "modes": 7350,
+                "perks": 3800,
+                "themes": 180
+              }
+            },
+            {
+              "day": 90,
+              "levels": 1350,
+              "balance": 862,
+              "factory": 15,
+              "hours": 8,
+              "modes": 10,
+              "orders": 65,
+              "goals": 17,
+              "earned": {
+                "campaign": 38295,
+                "rewarded_double": 7310,
+                "shop_ads": 9000,
+                "goals": 4310,
+                "passive": 17477,
+                "orders": 20615
+              },
+              "spent": {
+                "factory": 39977,
+                "help": 16628,
+                "modes": 25350,
+                "perks": 10900,
+                "themes": 3330
+              }
+            }
+          ]
+        },
+        {
+          "scenario": {
+            "name": "inactive",
+            "levels": 0,
+            "ads": false,
+            "helpEvery": 0,
+            "sessions": 1
+          },
+          "snapshots": [
+            {
+              "day": 1,
+              "levels": 0,
+              "balance": 40,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 0,
+              "earned": {},
+              "spent": {}
+            },
+            {
+              "day": 7,
+              "levels": 0,
+              "balance": 40,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 0,
+              "earned": {},
+              "spent": {}
+            },
+            {
+              "day": 30,
+              "levels": 0,
+              "balance": 40,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 0,
+              "earned": {},
+              "spent": {}
+            },
+            {
+              "day": 90,
+              "levels": 0,
+              "balance": 40,
+              "factory": 0,
+              "hours": 4,
+              "modes": 0,
+              "orders": 0,
+              "goals": 0,
+              "earned": {},
+              "spent": {}
+            }
+          ]
+        }
+      ]
+    },
+    "visualPhysics": {
+      "crossGroupCollision": true,
+      "sameGroupNoRepulsion": true,
+      "deterministicAtEqualSteps": true,
+      "finite": true
+    },
+    "adRules": {
+      "passed": true,
+      "prices": [
+        50,
+        100,
+        300
+      ],
+      "shop": "5/rolling hour",
+      "double": "once",
+      "interstitial": "zen 3 wins, loss cooldown, normal 5 wins",
+      "modePrices": {
+        "daily": 350,
+        "bonus": 600,
+        "zen": 900,
+        "weekly": 1200,
+        "endless": 1800,
+        "worldmix": 2500,
+        "flow": 3000,
+        "master": 4000,
+        "lab": 5000,
+        "editor": 6000
+      }
+    }
+  },
+  "nativeStageOnly": true,
+  "reproducibleStandalone": true,
+  "limits": [
+    "Chromium emulation with injected storage, not real devices",
+    "No real SDK, native binary, GPU or production analytics",
+    "Frame samples are animation-only; local recorded outcomes, not population retention or crash-free rate",
+    "Historical metrics retained but new aggregates start at V7.9",
+    "Full campaign checked logically, not all via touch; generator and solver identical to V7.8"
+  ]
+}

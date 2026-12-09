@@ -1,0 +1,51 @@
+{
+  "version": "7.7.0",
+  "status": "native integration source prepared; native binaries not built",
+  "source_modules": 36,
+  "changed_modules": [
+    "audio.js",
+    "identity.js",
+    "main.js",
+    "render.js",
+    "storage.js"
+  ],
+  "unchanged_modules": 31,
+  "journal_tests": 8,
+  "browser_mock": {
+    "native_mock": {
+      "restore": true,
+      "back": true,
+      "pause_resume": true,
+      "haptics_setting": true,
+      "balance": 4321,
+      "used": 1
+    },
+    "standalone_web": true,
+    "page_errors": []
+  },
+  "logical_tests": {
+    "rewards75": "passed",
+    "ads72": "passed",
+    "physics": "passed",
+    "full_campaign": "not rerun; generator and solver unchanged"
+  },
+  "build": {
+    "standalone_sha256": "c311156899f1c9a74935c9b34d0536c8376545f13b31e5642c3e6e32ab8cc3c8",
+    "stage_only": "passed",
+    "npm_install": "blocked: EAI_AGAIN registry.npmjs.org from npm view",
+    "capacitor_bundle": "not tested",
+    "android_sdk": "not installed",
+    "android_project": "not generated",
+    "ios_project": "not generated",
+    "APK_AAB_IPA": "not built"
+  },
+  "limitations": [
+    "native tests use mocked adapters",
+    "no real Android/iOS devices",
+    "no native plugin installation or signing",
+    "browser origin progress not automatically transferred",
+    "async native persistence requires force-stop device tests",
+    "app identifier provisional",
+    "ads remain simulated"
+  ]
+}

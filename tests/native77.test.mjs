@@ -1,0 +1,14 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {makeSaveJournal,decodeJournal,JOURNAL_KEY,SAVE_KEY} from '../native/save.mjs';
+const raw=(coins=40)=>JSON.stringify({v:1,coins,worldNext:3,slots:{a:{state:{alive:[1,0]}}}});
+const item=(rev,coins)=>JSON.stringify({rev,raw:raw(coins)});
+function fixture(n=null,l=null){const m=new Map(),native={value:n,fail:false,writes:[]};if(l)m.set(JOURNAL_KEY,l);const local={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};const preferences={get:async()=>({value:native.value}),set:async({value})=>{if(native.fail)throw Error('disk error');native.writes.push(value);native.value=value;}};return {m,native,local,preferences};}
+test('new native profile / save / reload',async()=>{let f=fixture(),j=await makeSaveJournal(f);assert.equal(j.initialSave,null);j.save(raw(52));assert(await j.flush());assert.equal((await makeSaveJournal(f)).initialSave,raw(52));});
+test('native newer than local, restore missing localStorage',async()=>{let f=fixture(item(7,123),item(6,23));let j=await makeSaveJournal(f);assert.equal(j.initialSave,raw(123));assert.equal(f.m.get(SAVE_KEY),raw(123));f.m.clear();assert.equal((await makeSaveJournal(f)).initialSave,raw(123));});
+test('local journal newer after process stopped',async()=>{let f=fixture(item(2,30),item(3,60));let j=await makeSaveJournal(f);assert.equal(j.initialSave,raw(60));assert(await j.flush());assert.equal(decodeJournal(f.native.value).rev,3);});
+test('rapid writes serialized / last write wins',async()=>{let f=fixture(),j=await makeSaveJournal(f);for(let n=1;n<=100;n++)j.save(raw(n));assert(await j.flush());assert.equal(decodeJournal(f.native.value).raw,raw(100));assert.equal(decodeJournal(f.native.value).rev,100);assert(f.native.writes.length<100);});
+test('failure retains last snapshot and can retry',async()=>{let f=fixture(),j=await makeSaveJournal(f);f.native.fail=true;j.save(raw(71));assert.equal(await j.flush(),false);assert(j.status().error);f.native.fail=false;assert(await j.flush());assert.equal(decodeJournal(f.native.value).raw,raw(71));});
+test('unavailable localStorage still loads and saves native',async()=>{let f=fixture(item(9,500));f.local={getItem(){throw Error()},setItem(){throw Error()}};let j=await makeSaveJournal(f);assert.equal(j.initialSave,raw(500));j.save(raw(525));assert(await j.flush());assert.equal(decodeJournal(f.native.value).raw,raw(525));});
+test('failed native read / malformed native save does not reset',async()=>{let f=fixture('broken');await assert.rejects(makeSaveJournal(f));f.preferences.get=async()=>{throw Error('read')};await assert.rejects(makeSaveJournal(f));assert.equal(f.native.writes.length,0);});
+test('legacy web save imported in same origin, invalid saves rejected',async()=>{let f=fixture();f.m.set(SAVE_KEY,raw(4321));let j=await makeSaveJournal(f);assert.equal(j.initialSave,raw(4321));assert.throws(()=>j.save('{}'));j.save(j.initialSave);assert(await j.flush());});

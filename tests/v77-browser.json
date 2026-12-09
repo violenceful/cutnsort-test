@@ -1,0 +1,12 @@
+{
+  "native_mock": {
+    "restore": true,
+    "back": true,
+    "pause_resume": true,
+    "haptics_setting": true,
+    "balance": 4321,
+    "used": 1
+  },
+  "standalone_web": true,
+  "page_errors": []
+}

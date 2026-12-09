@@ -1,0 +1,204 @@
+{
+  "version": "7.8.0",
+  "baseline": "7.7.0",
+  "tests": {
+    "monetization_contract": 8,
+    "native_journal": 8,
+    "browser": {
+      "web_demo_reward": true,
+      "web_no_fake_purchase": true,
+      "native_no_provider_no_reward": true,
+      "mock_reward_once": true,
+      "receipt_replay_after_restart": true,
+      "cancel_no_reward": true,
+      "mock_purchase_restore": true,
+      "rewarded_after_remove_ads": true,
+      "page_errors": []
+    },
+    "ads_rules": {
+      "passed": true,
+      "prices": [
+        50,
+        100,
+        300
+      ],
+      "shop": "5/rolling hour",
+      "double": "once",
+      "interstitial": "zen 3 wins, loss cooldown, normal 5 wins",
+      "modePrices": {
+        "daily": 350,
+        "bonus": 600,
+        "zen": 900,
+        "weekly": 1200,
+        "endless": 1800,
+        "worldmix": 2500,
+        "flow": 3000,
+        "master": 4000,
+        "lab": 5000,
+        "editor": 6000
+      }
+    },
+    "reward_regression": {
+      "boundaries": [
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          50,
+          10
+        ],
+        [
+          51,
+          20
+        ],
+        [
+          100,
+          20
+        ],
+        [
+          101,
+          25
+        ],
+        [
+          1000,
+          25
+        ],
+        [
+          1001,
+          30
+        ],
+        [
+          2000,
+          30
+        ],
+        [
+          2001,
+          40
+        ],
+        [
+          3000,
+          40
+        ],
+        [
+          3001,
+          50
+        ],
+        [
+          4000,
+          50
+        ],
+        [
+          4001,
+          60
+        ],
+        [
+          5000,
+          60
+        ],
+        [
+          5001,
+          70
+        ],
+        [
+          6000,
+          70
+        ],
+        [
+          6001,
+          80
+        ],
+        [
+          7000,
+          80
+        ],
+        [
+          7001,
+          90
+        ],
+        [
+          8000,
+          90
+        ],
+        [
+          8001,
+          100
+        ],
+        [
+          9000,
+          100
+        ],
+        [
+          9001,
+          110
+        ],
+        [
+          10000,
+          110
+        ]
+      ],
+      "bonus": "after 100: max(0,floor((par-5)/5)), capped at 10",
+      "baseTotal": 653975,
+      "replayNoReward": true,
+      "doubleOnce": true
+    },
+    "native_stage_only": true
+  },
+  "source_comparison": {
+    "unchanged_modules": [
+      "ads.js",
+      "adventureui.js",
+      "analytics.js",
+      "audio.js",
+      "collections.js",
+      "core.js",
+      "dom.js",
+      "economy.js",
+      "editor.js",
+      "effects.js",
+      "factory.js",
+      "generator.js",
+      "geometry.js",
+      "input.js",
+      "levels.js",
+      "localization.js",
+      "materials.js",
+      "mechanics.js",
+      "modes.js",
+      "palette.js",
+      "random.js",
+      "render.js",
+      "revolution.js",
+      "runtime.js",
+      "samples.js",
+      "software3d.js",
+      "solver.js",
+      "visualphysics.js",
+      "webgl.js",
+      "worldgen.js",
+      "worlds.js"
+    ],
+    "changed_or_added": [
+      "identity.js",
+      "main.js",
+      "monetization.js",
+      "session.js",
+      "storage.js",
+      "ui.js"
+    ],
+    "old_count": 36,
+    "new_count": 37
+  },
+  "limits": [
+    "No live SDK or store transaction, no server verification, no physical device, no full campaign rerun. Browser uses mocks. Local dedup guard bounded and not tamper-proof. Native adapter null."
+  ],
+  "html_sha256": "b1c2453557b102302987d83090b6823d5fff125acc3a409725eef383ad047649"
+}

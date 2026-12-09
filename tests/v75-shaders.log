@@ -1,0 +1,8 @@
+ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 12289: Could not open the default X display.
+ERR: Display.cpp:1097 (initialize): ANGLE Display::initialize error 12289: Could not open the default X display.
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "tests/shader-check.py", line 9, in <module>
+    d=get(None);a=I();b=I();assert init(d,C.byref(a),C.byref(b)),'eglInitialize failed';assert api(0x30A0);cfg=P();cnt=I();atts=(I*13)(0x3033,1,0x3040,0x40,0x3024,8,0x3023,8,0x3022,8,0x3021,8,0x3038);assert choose(d,atts,C.byref(cfg),1,C.byref(cnt)) and cnt.value;surf=surface(d,cfg,(I*5)(0x3057,32,0x3056,32,0x3038));ctx=context(d,cfg,None,(I*3)(0x3098,3,0x3038));assert surf and ctx and make(d,surf,surf,ctx)
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: eglInitialize failed

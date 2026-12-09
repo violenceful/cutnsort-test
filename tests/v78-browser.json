@@ -1,0 +1,11 @@
+{
+  "web_demo_reward": true,
+  "web_no_fake_purchase": true,
+  "native_no_provider_no_reward": true,
+  "mock_reward_once": true,
+  "receipt_replay_after_restart": true,
+  "cancel_no_reward": true,
+  "mock_purchase_restore": true,
+  "rewarded_after_remove_ads": true,
+  "page_errors": []
+}

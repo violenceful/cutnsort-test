@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: no provider is fail closed
+ok 1 - no provider is fail closed
+  ---
+  duration_ms: 6.641856
+  type: 'test'
+  ...
+# Subtest: valid reward and duplicate receipt
+ok 2 - valid reward and duplicate receipt
+  ---
+  duration_ms: 0.812211
+  type: 'test'
+  ...
+# Subtest: skip, mismatched request, and unverified reward
+ok 3 - skip, mismatched request, and unverified reward
+  ---
+  duration_ms: 0.976471
+  type: 'test'
+  ...
+# Subtest: concurrent calls are blocked
+ok 4 - concurrent calls are blocked
+  ---
+  duration_ms: 0.606269
+  type: 'test'
+  ...
+# Subtest: timeout and exception do not grant reward
+ok 5 - timeout and exception do not grant reward
+  ---
+  duration_ms: 10.268008
+  type: 'test'
+  ...
+# Subtest: only verified entitlement disables interstitial, rewarded unaffected
+ok 6 - only verified entitlement disables interstitial, rewarded unaffected
+  ---
+  duration_ms: 0.7523
+  type: 'test'
+  ...
+# Subtest: pending and cancelled purchase never grant entitlement
+ok 7 - pending and cancelled purchase never grant entitlement
+  ---
+  duration_ms: 0.491212
+  type: 'test'
+  ...
+# Subtest: store price comes from provider, receipt survives serialization
+ok 8 - store price comes from provider, receipt survives serialization
+  ---
+  duration_ms: 1.127768
+  type: 'test'
+  ...
+# Subtest: new native profile / save / reload
+ok 9 - new native profile / save / reload
+  ---
+  duration_ms: 2.006045
+  type: 'test'
+  ...
+# Subtest: native newer than local, restore missing localStorage
+ok 10 - native newer than local, restore missing localStorage
+  ---
+  duration_ms: 0.687517
+  type: 'test'
+  ...
+# Subtest: local journal newer after process stopped
+ok 11 - local journal newer after process stopped
+  ---
+  duration_ms: 0.46693
+  type: 'test'
+  ...
+# Subtest: rapid writes serialized / last write wins
+ok 12 - rapid writes serialized / last write wins
+  ---
+  duration_ms: 1.434133
+  type: 'test'
+  ...
+# Subtest: failure retains last snapshot and can retry
+ok 13 - failure retains last snapshot and can retry
+  ---
+  duration_ms: 0.891459
+  type: 'test'
+  ...
+# Subtest: unavailable localStorage still loads and saves native
+ok 14 - unavailable localStorage still loads and saves native
+  ---
+  duration_ms: 0.463704
+  type: 'test'
+  ...
+# Subtest: failed native read / malformed native save does not reset
+ok 15 - failed native read / malformed native save does not reset
+  ---
+  duration_ms: 1.022821
+  type: 'test'
+  ...
+# Subtest: legacy web save imported in same origin, invalid saves rejected
+ok 16 - legacy web save imported in same origin, invalid saves rejected
+  ---
+  duration_ms: 0.630745
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.346025

@@ -1,0 +1,268 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "moves": 1,
+      "ice": false,
+      "lab": false
+    },
+    {
+      "level": 2,
+      "moves": 1,
+      "ice": false,
+      "lab": false
+    },
+    {
+      "level": 3,
+      "moves": 3,
+      "ice": false,
+      "lab": false
+    },
+    {
+      "level": 4,
+      "moves": 2,
+      "ice": false,
+      "lab": false
+    },
+    {
+      "level": 5,
+      "moves": 3,
+      "ice": false,
+      "lab": false
+    },
+    {
+      "level": 6,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 7,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 8,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 9,
+      "moves": 4,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 10,
+      "moves": 1,
+      "ice": false,
+      "lab": true
+    },
+    {
+      "level": 11,
+      "moves": 2,
+      "ice": false,
+      "lab": true
+    },
+    {
+      "level": 12,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 13,
+      "moves": 4,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 14,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 15,
+      "moves": 5,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 16,
+      "moves": 7,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 17,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 18,
+      "moves": 4,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 19,
+      "moves": 2,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 20,
+      "moves": 3,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 21,
+      "moves": 4,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 22,
+      "moves": 2,
+      "ice": false,
+      "lab": true
+    },
+    {
+      "level": 23,
+      "moves": 6,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 24,
+      "moves": 4,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 25,
+      "moves": 6,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 26,
+      "moves": 3,
+      "ice": false,
+      "lab": true
+    },
+    {
+      "level": 27,
+      "moves": 5,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 28,
+      "moves": 5,
+      "ice": true,
+      "lab": false
+    },
+    {
+      "level": 29,
+      "moves": 2,
+      "ice": false,
+      "lab": true
+    },
+    {
+      "level": 30,
+      "moves": 1,
+      "ice": false,
+      "lab": false
+    }
+  ],
+  "layouts": [
+    {
+      "lang": "en",
+      "w": 320,
+      "h": 568,
+      "playBottom": 407.3
+    },
+    {
+      "lang": "en",
+      "w": 360,
+      "h": 800,
+      "playBottom": 616.1
+    },
+    {
+      "lang": "en",
+      "w": 390,
+      "h": 844,
+      "playBottom": 651.1
+    },
+    {
+      "lang": "en",
+      "w": 430,
+      "h": 932,
+      "playBottom": 739.1
+    },
+    {
+      "lang": "en",
+      "w": 768,
+      "h": 1024,
+      "playBottom": 831.1
+    },
+    {
+      "lang": "en",
+      "w": 844,
+      "h": 390,
+      "playBottom": 257
+    },
+    {
+      "lang": "ru",
+      "w": 320,
+      "h": 568,
+      "playBottom": 404.8
+    },
+    {
+      "lang": "ru",
+      "w": 360,
+      "h": 800,
+      "playBottom": 612.3
+    },
+    {
+      "lang": "ru",
+      "w": 390,
+      "h": 844,
+      "playBottom": 647.3
+    },
+    {
+      "lang": "ru",
+      "w": 430,
+      "h": 932,
+      "playBottom": 735.3
+    },
+    {
+      "lang": "ru",
+      "w": 768,
+      "h": 1024,
+      "playBottom": 827.3
+    },
+    {
+      "lang": "ru",
+      "w": 844,
+      "h": 390,
+      "playBottom": 257
+    }
+  ],
+  "localeAuto": true,
+  "graphicsPreference": true,
+  "progress": 30,
+  "milestones": true,
+  "earlyLossNoAd": true,
+  "lateLossAd": true,
+  "persistence": true,
+  "englishModals": 6,
+  "pageErrors": [],
+  "externalRequests": []
+}

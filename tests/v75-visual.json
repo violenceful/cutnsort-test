@@ -1,0 +1,60 @@
+{
+  "graphics": {
+    "mode": "high",
+    "active": false,
+    "backend": "software-raymarch",
+    "failed": true,
+    "revision": 0,
+    "vertices": 0
+  },
+  "materials": {
+    "2d": {
+      "distinct": 12
+    },
+    "high": {
+      "distinct": 12
+    }
+  },
+  "samples": {
+    "loaded": 3,
+    "played": 7,
+    "errors": 0,
+    "available": 3
+  },
+  "flightSettled": true,
+  "flight": {
+    "n": 7,
+    "flights": 13,
+    "units": 13
+  },
+  "payouts": [
+    {
+      "level": 101,
+      "par": 15,
+      "gain": 27,
+      "base": 25,
+      "bonus": 0,
+      "expected": 27
+    },
+    {
+      "level": 2001,
+      "par": 17,
+      "gain": 42,
+      "base": 40,
+      "bonus": 0,
+      "expected": 42
+    },
+    {
+      "level": 10000,
+      "par": 32,
+      "gain": 715,
+      "base": 110,
+      "bonus": 600,
+      "expected": 715
+    }
+  ],
+  "pageErrors": [],
+  "warnings": [
+    "2D fallback: WebGL2 unavailable"
+  ]
+}

@@ -1,0 +1,22 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+R=Path(__file__).resolve().parents[1]; html=(R/'dist/cut-and-sort-v7.9.html').read_text(); results={}; screens=R/'tests/screens-v79-ads';screens.mkdir(exist_ok=True)
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage']);ctx=b.new_context(viewport={'width':320,'height':568},has_touch=True,is_mobile=True,offline=True,locale='en-US');p=ctx.new_page();err=[];p.on('pageerror',lambda e:err.append(str(e)));p.set_default_timeout(5000)
+ def load(mode='web',raw=None):
+  p.goto('about:blank');pre='window.__store={};Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>window.__store[k]||null,setItem:(k,v)=>window.__store[k]=v}});window.__saved=null;window.__owned=false;window.__receipt="receipt-1";window.__reward=true;'
+  if mode!='web':pre+='window.CSNative={initialSave:'+json.dumps(raw)+',save:r=>window.__saved=r,haptic:()=>Promise.resolve(),flush:()=>Promise.resolve(true),exit:()=>{}};'
+  if mode=='mock':pre+='CSNative.monetization={showAd:async a=>({requestId:a.requestId,status:a.kind==="interstitial"?"dismissed":window.__reward?"rewarded":"dismissed",verified:true,receipt:window.__receipt}),getProduct:async()=>({sku:"remove_ads",priceLabel:"€2.99"}),getEntitlements:async()=>({status:"verified",verified:true,removeAds:window.__owned}),purchase:async()=>({status:"verified",verified:true,removeAds:window.__owned=true}),restore:async()=>({status:"verified",verified:true,removeAds:window.__owned})};'
+  p.set_content(html.replace('<script>','<script>'+pre+'</script><script>',1));p.wait_for_function('window.CS5!==undefined');p.evaluate('()=>{profile.settings.motion=true;profile.settings.sound=false;profile.tipSeen.welcome=true;closeModal();}')
+ def shop():p.click('#homeCoin');p.wait_for_selector('#shopAdButton')
+ load();shop();p.click('#shopAdButton');p.wait_for_function('$runtime.modalKind==="demoAd"');p.locator('#sheet .sheetActions .primary').click();p.wait_for_function('profile.coins===90');results['web_demo_reward']=True
+ p.get_by_role('button',name='Remove ads',exact=True).click();p.wait_for_selector('#purchaseStatus');assert 'not available' in p.locator('#purchaseStatus').inner_text();p.screenshot(path=str(screens/'remove-ads-web.png'));results['web_no_fake_purchase']=True
+ load('native');shop();p.click('#shopAdButton');p.wait_for_timeout(150);assert p.evaluate('profile.coins')==40;assert p.evaluate('$runtime.modalKind')=='currencyInfo';assert not p.evaluate('interstitialEnabled()');results['native_no_provider_no_reward']=True
+ load('mock');shop();p.click('#shopAdButton');p.wait_for_function('profile.coins===90 && $runtime.modalKind==="currencyInfo"');raw=p.evaluate('window.__saved');p.click('#shopAdButton');p.wait_for_function('$runtime.modalKind==="currencyInfo"');assert p.evaluate('profile.coins')==90;results['mock_reward_once']=True
+ load('mock',raw);shop();p.click('#shopAdButton');p.wait_for_function('$runtime.modalKind==="currencyInfo"');assert p.evaluate('profile.coins')==90;results['receipt_replay_after_restart']=True
+ p.evaluate('window.__receipt="receipt-2";window.__reward=false');p.click('#shopAdButton');p.wait_for_function('$runtime.modalKind==="currencyInfo"');assert p.evaluate('profile.coins')==90;results['cancel_no_reward']=True
+ p.evaluate("document.querySelector('.toast')?.remove()");p.get_by_role('button',name='Remove ads',exact=True).click();p.get_by_role('button',name='Buy · €2.99',exact=True).wait_for();p.screenshot(path=str(screens/'remove-ads-mock.png'));p.get_by_role('button',name='Buy · €2.99',exact=True).click();p.wait_for_function('monetization.owned()');assert not p.evaluate('interstitialEnabled()');p.get_by_role('button',name='Restore purchases',exact=True).wait_for();p.screenshot(path=str(screens/'remove-ads-owned.png'));p.get_by_role('button',name='Restore purchases',exact=True).click();p.wait_for_function('!monetization.busy()');assert p.evaluate('monetization.owned()');results['mock_purchase_restore']=True
+ p.get_by_role('button',name='Shop',exact=True).click();p.evaluate('window.__receipt="receipt-3";window.__reward=true');p.click('#shopAdButton');p.wait_for_function('profile.coins===140');results['rewarded_after_remove_ads']=True
+ results['page_errors']=err;assert not err,err;b.close()
+(R/'tests/v79-ads-browser.json').write_text(json.dumps(results,indent=2));print(json.dumps(results))

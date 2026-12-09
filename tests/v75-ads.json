@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "prices": [
+    50,
+    100,
+    300
+  ],
+  "shop": "5/rolling hour",
+  "double": "once",
+  "interstitial": "zen 3 wins, loss cooldown, normal 5 wins",
+  "modePrices": {
+    "daily": 350,
+    "bonus": 600,
+    "zen": 900,
+    "weekly": 1200,
+    "endless": 1800,
+    "worldmix": 2500,
+    "flow": 3000,
+    "master": 4000,
+    "lab": 5000,
+    "editor": 6000
+  }
+}
